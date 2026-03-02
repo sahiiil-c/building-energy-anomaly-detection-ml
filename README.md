@@ -1,4 +1,4 @@
-# building-energy-anomaly-detection-ml
+# Building-energy-anomaly-detection-ml
 
 ## 📌 Project Overview
 
